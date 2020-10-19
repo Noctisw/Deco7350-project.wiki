@@ -1,12 +1,25 @@
-Welcome to the BitterLitter
+Welcome to BitterLitter
+## Team Cupcakes - Members
+Junxiang Wang<br>
+Wanli Jiang<br>
+Yuexi Xu<br>
+RuoQi Jiang
 
-## Iteration 1
-_Description_
+## Problem Space
+### Description
+The proposed solution is to provide a platform for in-need users to 
+* use a camera assistant to sort the garbage
+* track own data as well as a family group
+* build up their awareness of sorting garbage
 ***
-This is iteration1 
-***
-[Iteration 1 home page](https://github.com/Noctisw/Deco7350-project/wiki/Iteration-1)
+[Design Oppotunities](https://github.com/Noctisw/Deco7350-project/wiki/Design-Opportunities)
 
-## Iteration 2
+[Stakeholders](https://github.com/Noctisw/Deco7350-project/wiki/Stakeholders)
 
-## Iteration 3
+## Interviews
+
+## Prototypes
+
+## User Testings
+
+## Future Plan
