@@ -8,6 +8,7 @@ RuoQi Jiang
 ## Problem Space
 ### Researches
 Problem found:
+
 Previous designs:
 ### Description
 The proposed solution is to provide a platform for in-need users to 
