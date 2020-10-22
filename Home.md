@@ -6,6 +6,7 @@ Yuexi Xu<br>
 RuoQi Jiang
 
 ## Problem Space
+### Researches
 ### Description
 The proposed solution is to provide a platform for in-need users to 
 * use a camera assistant to sort the garbage
