@@ -20,6 +20,10 @@ The proposed solution is to provide a platform for in-need users to
 ## Interviews
 
 ## Prototypes
+### Wireframes(low fidelity prototype)
+### Medium fidelity prototype
+### Medium fidelity prototype(After evaluation)
+### Final Prototype
 
 ## User Testings
 
