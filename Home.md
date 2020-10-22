@@ -7,7 +7,7 @@ RuoQi Jiang
 
 ## Problem Space
 ### Researches
-Problem found:
+Problems found:
 
 Previous designs:
 ### Description
