@@ -34,5 +34,5 @@ The proposed solution is to provide a platform for in-need users to
 
 ## User Testings
 ## Future Plan
-##Poster
+## Poster
 ![](https://user-images.githubusercontent.com/70548881/97461403-b3e79280-1978-11eb-9624-58a8cf135cc8.jpg)
