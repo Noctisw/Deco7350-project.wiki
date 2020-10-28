@@ -5,8 +5,8 @@ Wanli Jiang<br>
 Yuexi Xu<br>
 RuoQi Jiang
 
-## Problem Space
-### Researches
+## Researches
+### Problem Space
 Problems found:
 
 Previous designs:<br/>
