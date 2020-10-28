@@ -33,5 +33,6 @@ The proposed solution is to provide a platform for in-need users to
 ### Final Prototype
 
 ## User Testings
-
 ## Future Plan
+##Poster
+![](https://github.com/Noctisw/Deco7350-project/files/5453102/poster.pdf)
