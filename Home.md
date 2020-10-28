@@ -13,6 +13,7 @@ Previous designs:<br/>
 Most designs focus on the function that can help people sort waste automatically. They try to help people sort waste in the behavior stage.
 Therefore, we think of designing a product that can help waste sorting in an awareness stage.
 
+## Design concept
 ### Description
 The proposed solution is to provide a platform for in-need users to 
 * use a camera assistant to sort the garbage
