@@ -10,8 +10,8 @@ RuoQi Jiang
 Problems found:
 
 Previous designs:
-Most designs focus on the function that can help people sort waste automatically. They try to help people sort waste in the behavior stage.
-Therefore, we think of designing a product that can help waste sorting in an awareness stage. 
+*Most designs focus on the function that can help people sort waste automatically. They try to help people sort waste in the behavior stage.
+Therefore, we think of designing a product that can help waste sorting in an awareness stage.
 
 ### Description
 The proposed solution is to provide a platform for in-need users to 
