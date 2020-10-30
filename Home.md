@@ -13,6 +13,7 @@ Previous designs:<br/>
 Most designs focus on the function that can help people sort waste automatically. They try to help people sort waste in the behavior stage.
 Therefore, we think of designing a product that can help waste sorting in an awareness stage.
 ## Requirement
+[Design Oppotunities](https://github.com/Noctisw/Deco7350-project/wiki/Design-Opportunities)
 
 ## Design concept
 ### Description
@@ -21,7 +22,6 @@ The proposed solution is to provide a platform for in-need users to
 * track own data as well as a family group
 * build up their awareness of sorting garbage
 ***
-[Design Oppotunities](https://github.com/Noctisw/Deco7350-project/wiki/Design-Opportunities)
 
 [Stakeholders](https://github.com/Noctisw/Deco7350-project/wiki/Stakeholders)
 
