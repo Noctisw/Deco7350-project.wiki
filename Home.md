@@ -25,7 +25,13 @@ The proposed solution is to provide a platform for in-need users to
 ![](https://user-images.githubusercontent.com/70548881/97705213-ac49fa00-1aee-11eb-8d8d-4a4b7ef53df9.png)
 ***
 
-[Stakeholders](https://github.com/Noctisw/Deco7350-project/wiki/Stakeholders)
+[Stakeholders](https://github.com/Noctisw/Deco7350-project/wiki/Stakeholders)<br/>
+Two target users from the discussion:<br/>
+Main users: Households<br/>
+Second User: Environmentalists
+### Persona
+
+
 
 ## Interviews
 
