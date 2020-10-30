@@ -30,7 +30,7 @@ Two target users from the discussion:<br/>
 Main users: Households<br/>
 Second User: Environmentalists
 ### Persona
-
+![](https://user-images.githubusercontent.com/70548881/97707864-e3baa580-1af2-11eb-9bbc-a986d34f6edf.png)
 
 
 ## Interviews
