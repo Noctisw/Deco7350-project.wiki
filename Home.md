@@ -45,8 +45,6 @@ Second User: Environmentalists
 ![](https://user-images.githubusercontent.com/70548881/97711862-96413700-1af8-11eb-89a0-f15fb0a0e8cd.png)
 
 
-## Interviews
-
 ## Prototypes
 ### Wireframes(low fidelity prototype)
 ![](https://user-images.githubusercontent.com/70548881/97457953-34a48f80-1975-11eb-81ec-e6894aa95d12.jpg)
