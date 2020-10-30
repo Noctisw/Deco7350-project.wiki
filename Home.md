@@ -12,6 +12,7 @@ Problems found:
 Previous designs:<br/>
 Most designs focus on the function that can help people sort waste automatically. They try to help people sort waste in the behavior stage.
 Therefore, we think of designing a product that can help waste sorting in an awareness stage.
+## Requirement
 
 ## Design concept
 ### Description
