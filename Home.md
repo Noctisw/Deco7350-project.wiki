@@ -32,7 +32,7 @@ From Tutor's advice, there were too many functions, it would cost a lot of time 
 ### New function map
 ![](https://user-images.githubusercontent.com/70548881/97717821-2df65380-1b00-11eb-943b-4c1afed0e07e.png)
 ***
-
+### Target Audience
 [Stakeholders](https://github.com/Noctisw/Deco7350-project/wiki/Stakeholders)<br/>
 Two target users from the discussion:<br/>
 Main users: Households<br/>
