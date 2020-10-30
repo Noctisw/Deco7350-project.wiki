@@ -21,6 +21,8 @@ The proposed solution is to provide a platform for in-need users to
 * use a camera assistant to sort the garbage
 * track own data as well as a family group
 * build up their awareness of sorting garbage
+### Initial function map
+
 ***
 
 [Stakeholders](https://github.com/Noctisw/Deco7350-project/wiki/Stakeholders)
