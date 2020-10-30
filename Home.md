@@ -54,7 +54,7 @@ Second User: Environmentalists
 ### Final Prototype
 
 ## User Testings
-[Testing plan](https://github.com/Noctisw/Deco7350-project/wiki/test-plan)<br/>
+[Testing plan](https://github.com/Noctisw/Deco7350-project/wiki/testing-plan)<br/>
 ## Future Plan
 ## Poster
 ![](https://user-images.githubusercontent.com/70548881/97461403-b3e79280-1978-11eb-9624-58a8cf135cc8.jpg)
