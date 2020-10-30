@@ -55,6 +55,7 @@ Second User: Environmentalists
 
 ## User Testings
 [Testing plan](https://github.com/Noctisw/Deco7350-project/wiki/testing-plan)<br/>
+We made an evaluation of the medium-fidelity prototype. The goal is to test the usability of the application and whether the functions we designed met the requirements.
 ## Future Plan
 ## Poster
 ![](https://user-images.githubusercontent.com/70548881/97461403-b3e79280-1978-11eb-9624-58a8cf135cc8.jpg)
