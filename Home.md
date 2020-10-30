@@ -11,7 +11,9 @@ Problems found:
 
 Previous designs:<br/>
 Most designs focus on the function that can help people sort waste automatically. They try to help people sort waste in the behavior stage.
-Therefore, we think of designing a product that can help waste sorting in an awareness stage.
+For example, we found a lot of designs that are to develop smart trash cans to sort the waste automatically. 
+Our designs:<br/>
+Compared with the existing design, we plan to pay attention to the awareness stage. From interviews, we found that most people know the importance of waste sorting and they are willing to do that but some obstacles prevented them from persisting. We generated these pain points from the interviewees and set them as the design opportunities in the Requirements.
 ## Requirement
 [Design Oppotunities](https://github.com/Noctisw/Deco7350-project/wiki/Design-Opportunities)
 
