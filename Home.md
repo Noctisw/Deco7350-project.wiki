@@ -52,6 +52,7 @@ Second User: Environmentalists
 ### Medium fidelity prototype
 https://xd.adobelanding.com/en/xd-cloud-file-launch/?name=https%3A%2F%2Fcc-api-storage.adobe.io%2Fid%2Furn%3Aaaid%3Asc%3AAP%3A50341b3f-8897-4a04-9ec9-f6d8f0006af4
 ### Medium fidelity prototype(After evaluation)
+https://xd.adobe.com/view/62b15913-f798-4b3a-82ba-f86999f067cd-37e2/
 ### Final Prototype
 
 ## User Testings
