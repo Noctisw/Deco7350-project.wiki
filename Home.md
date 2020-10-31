@@ -61,7 +61,7 @@ We get some feedback from the testers. From TAM result, most testers think our f
 ### Wireframes(low fidelity prototype)
 ![](https://user-images.githubusercontent.com/70548881/97457953-34a48f80-1975-11eb-81ec-e6894aa95d12.jpg)
 ### Medium fidelity prototype
-https://xd.adobelanding.com/en/xd-cloud-file-launch/?name=https%3A%2F%2Fcc-api-storage.adobe.io%2Fid%2Furn%3Aaaid%3Asc%3AAP%3A50341b3f-8897-4a04-9ec9-f6d8f0006af4
+https://xd.adobe.com/view/718b136d-cfbe-4e78-9258-22e11d4b23a1-24d8/
 ### Medium fidelity prototype(After evaluation)
 https://xd.adobe.com/view/62b15913-f798-4b3a-82ba-f86999f067cd-37e2/
 ### Final Prototype
