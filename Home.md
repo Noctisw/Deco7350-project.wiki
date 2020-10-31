@@ -50,6 +50,10 @@ We did not test the wireframe, because it is not interactive. Therefore We held 
 * The main color should be mainly green to fit the theme. In addition, the entire color matching should be lighter to provide a clean interface.
 * The layout should be changed. Because it is a web application on mobile devices. The typesetting in the wireframe is too dense, many icons are to small to be placed on a mobile interface.
 *  It is not necessary to design a home page(menu page), the navigation bar on the bottom can work better.
+
+### After evaluation of medium-prototype:
+We get some feedback from the testers. From TAM result, most testers think our functions really stimulated them to sort garbage to some extent ，and some of the testers are willing to use the app for waste sorting in the future. From interviews in the evaluation, we got some suggestion about the functions and UI:
+*  
 ## Prototypes
 ### Wireframes(low fidelity prototype)
 ![](https://user-images.githubusercontent.com/70548881/97457953-34a48f80-1975-11eb-81ec-e6894aa95d12.jpg)
