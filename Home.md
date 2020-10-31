@@ -84,6 +84,8 @@ Based on the user feedback, we had several changes:<br>
 3.	Add a function corresponding to adding family members in the tracker <br>
 4.	Modified the reward system <br>
 5.	Changed the forum home icon to a forum icon <br>
+The group Tracker is made for family users. Sometimes, a person may not be able to stay at home for a whole day to record the waste. Therefore, the family tracker is a shared tracker that the family member can be added into the tracker and it will analyze the total recordings. Another reason to develop this family tracker is that we think sometimes mutual supervision between family members is more effective than persistence alone.
+And we made a scenario for the family users. 
 
 ## Prototypes
 ### Wireframes(low fidelity prototype)
