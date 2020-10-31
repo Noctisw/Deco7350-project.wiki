@@ -17,6 +17,28 @@ For example, we found a lot of designs that are to develop smart trash cans to s
 
 Our designs:<br/>
 Compared with the existing design, we plan to pay attention to the awareness stage. From interviews, we found that most people know the importance of waste sorting and they are willing to do that but some obstacles prevented them from persisting. We generated these pain points from the interviewees and set them as the design opportunities in the Requirements.
+### Australian waste classification
+* The trash bin with the yellow lid is used to collect recyclable garbage.<br/>
+Such as various hard plastic bottles and containers<br/>
+Glass bottles and jars (green, amber and colorless)<br/>
+Aluminum, steel and aerosol cans<br/>
+Cardboard boxes for milk and juice<br/>
+Aluminum foil<br/>
+Newspapers and magazines<br/>
+Cardboard (unwaxed fruit and vegetable box)<br/>
+Office paper and envelopes<br/>
+Phone book etc.
+* The trash can with green lid is used to recycle green garbage<br/>
+Like branches<br/>
+Leaves<br/>
+Small branches<br/>
+Mowing<br/>
+Non-toxic weeds (remove soil), etc.
+* The trash can with red lid is used to hold non-recyclable household garbage<br/>
+Peel, food residue, etc.<br/>
+* E-waste designated recycling<br/>
+Discarded electrical appliances or electronic equipment that are no longer used, including batteries, computers, refrigerators, air conditioners, washing machines, televisions, etc.
+
 ## Requirement
 [Design Oppotunities](https://github.com/Noctisw/Deco7350-project/wiki/Design-Opportunities)<br/>
 [System Requirement](https://github.com/Noctisw/Deco7350-project/wiki/System-Requirement)
