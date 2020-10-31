@@ -9,13 +9,16 @@ RuoQi Jiang
 
 ## Researches
 ### Problem Space
-Problems found:
+In the modern world, there are rapidly increasing kinds of garbage produced by humans, which includes electronic waste and plastic waste as so on. These types of garbage are not biodegradable, if they were improperly handled to be buried underground could damage soil, groundwater and our habitats. Furthermore, different waste concentrates rotting together may produce chemical reactions resulting in harmful gases and causing air pollution. In addition, some recyclable resources such as glass, oil and so on should be conducted differently with other waste, since they could be reused and to reduce pressure in natural resources used for manufacturing these products (Shanyong & ShuYang 2020). Waste that is not sorted at the source is difficult to recycle. In fact, recycling is only feasible if the material flow is uniform. Separating mixed waste (called "over-separation") is not only difficult on a technical level , but also more costly.<br/>
+Therefore, modern people have considered how to classify garbage correctly and deal with them applying the most appropriate method separately. The main purpose of these behaviors is to protect the environment and people’ health.<br/>
+Nowadays，we can see clearly what contributions the government has done. For example, we could see the advertisements for encouraging waste sorting. In addition, garbage bins with different functions such as recycling bins and green waste as well as garbage bins are set in front of citizens’ homes. Normally，waste management plans consist of two phases. Firstly, garbage collection from residential homes then transport to recent Waste Transport Centers. Usually, citizens have classified garbage into the corresponding bins where in front of their house, then these classified wastes will be collected by truck and doing the transfer work. Secondly, waste will be transferred from the Waste Transport Center to recent waste disposal stations such as landfill stations and recycling stations as well as harmful garbage disposal centers depending on the classification of these wastes(Catherine & Xiaocui 2020).<br/>
+However, what we pay more attention to discuss is whether residents classify garbage categories before throwing rubbish or not. To some extent, individuals doing the waste sorting at home is to give a hand to the relevant authority. This is because, if the stage 1 has been completed successfully by residents, that means the Waste Transport Center could not make the extra effort to manage these wastes. Therefore, how to effectively encourage most residents to do classification well is worth for us to explore.<br/>
 
-Previous designs:<br/>
+### Previous designs
 Most designs focus on the function that can help people sort waste automatically. They try to help people sort waste in the behavior stage.
 For example, we found a lot of designs that are to develop smart trash cans to sort the waste automatically. <br/>
 
-Our designs:<br/>
+### Our designs
 Compared with the existing design, we plan to pay attention to the awareness stage. From interviews, we found that most people know the importance of waste sorting and they are willing to do that but some obstacles prevented them from persisting. We generated these pain points from the interviewees and set them as the design opportunities in the Requirements.
 ### Australian waste classification
 * The trash bin with the yellow lid is used to collect recyclable garbage.<br/>
