@@ -16,7 +16,7 @@ For example, we found a lot of designs that are to develop smart trash cans to s
 Our designs:<br/>
 Compared with the existing design, we plan to pay attention to the awareness stage. From interviews, we found that most people know the importance of waste sorting and they are willing to do that but some obstacles prevented them from persisting. We generated these pain points from the interviewees and set them as the design opportunities in the Requirements.
 ## Requirement
-[Design Oppotunities](https://github.com/Noctisw/Deco7350-project/wiki/Design-Opportunities)
+[Design Oppotunities](https://github.com/Noctisw/Deco7350-project/wiki/Design-Opportunities)<br/>
 [System Requirement](https://github.com/Noctisw/Deco7350-project/wiki/System-Requirement)
 
 ## Design concept
