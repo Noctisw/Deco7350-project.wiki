@@ -73,25 +73,25 @@ We made an evaluation of the medium-fidelity prototype. The goal is to test the 
 
 # User feedback
 In-depth interview feedback
-*P1: 
- the forest function is not obvious
-I would like to have the real medal and coupon in-store
-I really like the scan function and it is clear and quickly
-I think the Australia system has different garbage sorting names
-P2:
-5.	I want the reward like a beautiful eco bag
-6.	camera is useful; I would recommend my friend to use it as if they can use it I would use it too
-P3:
-7.	social comparison: beat how many other users
-8.	you can add a hashtag since there is no title for each blog
-9.	the privilege in post blogs need to add a function of Select different Community
-P4:
-1.	To record some waste, the scanning system is not necessary, they want to record some waste by directly type into the data base.
-2.	After Scan you might need to add a pop window of the medal to notice us
-P5:
-1.	household group tracker is more important! I am not alone at the home to do the garbage sorting
-2.	can you change the home icon of the navigation bar, it is confused for misunderstanding the app as a forum app
-3.	you might need to modify the waste sorting system, the name is not exactly right
+•	P1: 
+o	the forest function is not obvious
+o	I would like to have the real medal and coupon in-store
+o	I really like the scan function and it is clear and quickly
+o	I think the Australia system has different garbage sorting names
+•	P2:
+o	I want the reward like a beautiful eco bag
+o	camera is useful; I would recommend my friend to use it as if they can use it I would use it too
+•	P3:
+o	social comparison: beat how many other users
+o	you can add a hashtag since there is no title for each blog
+o	the privilege in post blogs need to add a function of Select different Community
+•	P4:
+o	To record some waste, the scanning system is not necessary, they want to record some waste by directly typing into the database.
+o	After Scan you might need to add a pop window of the medal to notice us
+•	P5:
+o	household group tracker is more important! I am not alone in the home to do the garbage sorting
+o	can you change the home icon of the navigation bar, it is confused for misunderstanding the app as a forum app
+o	you might need modify the waste sorting system, the name is not exactly right
 
 ## Future Plan
 In our last interview, we got some feedback from users. (a) The user said that sometimes he/she will let the children throw garbage, but his/her children may not be equipped with mobile phones, so the person who throws the garbage and the person who takes the phone is not the same person. (B) The user does not want to use the camera function all the time, because it will need to delete these photos, which is very troublesome.<br>
