@@ -77,8 +77,14 @@ We did not test the wireframe, because it is not interactive. Therefore We held 
 *  It is not necessary to design a home page(menu page), the navigation bar on the bottom can work better.
 
 ### After evaluation of medium-prototype:
-We get some feedback from the testers. From TAM result, most testers think our functions really stimulated them to sort garbage to some extent ，and some of the testers are willing to use the app for waste sorting in the future. We also made some changes according to the feedback of testers:
-*  
+We get some feedback from the testers. From TAM result, most testers think our functions really stimulated them to sort garbage to some extent ，and some of the testers are willing to use the app for waste sorting in the future. 
+Based on the user feedback, we had several changes:<br>
+1.	Add a hashtag for blogs <br>
+2.	Add a function of group tacker <br>
+3.	Add a function corresponding to adding family members in the tracker <br>
+4.	Modified the reward system <br>
+5.	Changed the forum home icon to a forum icon <br>
+
 ## Prototypes
 ### Wireframes(low fidelity prototype)
 ![](https://user-images.githubusercontent.com/70548881/97457953-34a48f80-1975-11eb-81ec-e6894aa95d12.jpg)
@@ -118,12 +124,6 @@ o	household group tracker is more important! I am not alone in the home to do th
 o	can you change the home icon of the navigation bar, it is confused for misunderstanding the app as a forum app<br/>
 o	you might need modify the waste sorting system, the name is not exactly right<br/>
 
-Based on the user feedback, we had several changes:<br>
-1.	Add a hashtag for blogs <br>
-2.	Add a function of group tacker <br>
-3.	Add a function corresponding to adding family members in the tracker <br>
-4.	Modified the reward system <br>
-5.	Changed the forum home icon to a forum icon <br>
 
 ## Future Plan
 In our last interview, we got some feedback from users.<br/>
