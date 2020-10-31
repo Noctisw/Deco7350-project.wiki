@@ -54,6 +54,7 @@ https://xd.adobelanding.com/en/xd-cloud-file-launch/?name=https%3A%2F%2Fcc-api-s
 ### Medium fidelity prototype(After evaluation)
 https://xd.adobe.com/view/62b15913-f798-4b3a-82ba-f86999f067cd-37e2/
 ### Final Prototype
+[Final Prototype](https://github.com/Noctisw/Deco7350-project/code)
 
 ## User Testings
 [Testing plan](https://github.com/Noctisw/Deco7350-project/wiki/testing-plan)<br/>
