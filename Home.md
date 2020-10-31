@@ -71,7 +71,7 @@ https://xd.adobe.com/view/62b15913-f798-4b3a-82ba-f86999f067cd-37e2/
 [Testing plan](https://github.com/Noctisw/Deco7350-project/wiki/testing-plan)<br/>
 We made an evaluation of the medium-fidelity prototype. The goal is to test the usability of the application and whether the functions we designed met the requirements.
 ## Future Plan
-In our last interview, we got some feedback from users. (a) The user said that sometimes he/she will let the children throw garbage, but his/her children may not be equipped with mobile phones, so the person who throws the garbage and the person who takes the phone is not the same person. (B) The user does not want to use the camera function all the time, because it will need to delete these photos, which is very troublesome.
+In our last interview, we got some feedback from users. (a) The user said that sometimes he/she will let the children throw garbage, but his/her children may not be equipped with mobile phones, so the person who throws the garbage and the person who takes the phone is not the same person. (B) The user does not want to use the camera function all the time, because it will need to delete these photos, which is very troublesome.<br>
 Therefore, we plan to transplant the scan function to the trash can in the future, install a sensor in the trash can and then use it to automatically record the garbage classification information, and then transfer the information obtained from the trash can to the database to facilitate the behaviour of the track function analysis.
 ## Poster
 ![](https://user-images.githubusercontent.com/70548881/97461403-b3e79280-1978-11eb-9624-58a8cf135cc8.jpg)
