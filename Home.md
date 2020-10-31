@@ -70,6 +70,29 @@ https://xd.adobe.com/view/62b15913-f798-4b3a-82ba-f86999f067cd-37e2/
 ## User Testings
 [Testing plan](https://github.com/Noctisw/Deco7350-project/wiki/testing-plan)<br/>
 We made an evaluation of the medium-fidelity prototype. The goal is to test the usability of the application and whether the functions we designed met the requirements.
+
+# User feedback
+In-depth interview feedback
+*P1: 
+ the forest function is not obvious
+I would like to have the real medal and coupon in-store
+I really like the scan function and it is clear and quickly
+I think the Australia system has different garbage sorting names
+P2:
+5.	I want the reward like a beautiful eco bag
+6.	camera is useful; I would recommend my friend to use it as if they can use it I would use it too
+P3:
+7.	social comparison: beat how many other users
+8.	you can add a hashtag since there is no title for each blog
+9.	the privilege in post blogs need to add a function of Select different Community
+P4:
+1.	To record some waste, the scanning system is not necessary, they want to record some waste by directly type into the data base.
+2.	After Scan you might need to add a pop window of the medal to notice us
+P5:
+1.	household group tracker is more important! I am not alone at the home to do the garbage sorting
+2.	can you change the home icon of the navigation bar, it is confused for misunderstanding the app as a forum app
+3.	you might need to modify the waste sorting system, the name is not exactly right
+
 ## Future Plan
 In our last interview, we got some feedback from users. (a) The user said that sometimes he/she will let the children throw garbage, but his/her children may not be equipped with mobile phones, so the person who throws the garbage and the person who takes the phone is not the same person. (B) The user does not want to use the camera function all the time, because it will need to delete these photos, which is very troublesome.<br>
 Therefore, we plan to transplant the scan function to the trash can in the future, install a sensor in the trash can and then use it to automatically record the garbage classification information, and then transfer the information obtained from the trash can to the database to facilitate the behaviour of the track function analysis.
