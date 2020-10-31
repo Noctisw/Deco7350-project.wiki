@@ -93,6 +93,13 @@ o	household group tracker is more important! I am not alone in the home to do th
 o	can you change the home icon of the navigation bar, it is confused for misunderstanding the app as a forum app<br/>
 o	you might need modify the waste sorting system, the name is not exactly right<br/>
 
+Based on the user feedback, we had several changes:<br>
+1.	Add a hashtag for blogs <br>
+2.	Add a function of group tacker <br>
+3.	Add a function corresponding to adding family members in the tracker <br>
+4.	Modified the reward system <br>
+5.	Changed the forum home icon to a forum icon <br>
+
 ## Future Plan
 In our last interview, we got some feedback from users.<br/>
 * (a)The user said that sometimes he/she will let the children throw garbage, but his/her children may not be equipped with mobile phones, so the person who throws the garbage and the person who takes the phone is not the same person. 
