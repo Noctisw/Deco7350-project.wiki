@@ -45,8 +45,7 @@ To ensure users have positive feedbacks and demand to use the proposed solution 
 | Source | UX Goals | Measures | Requirements |
 |--------|:-------------:|:-------------:|:-------------:|
 | Persona 1:“Want sustainable feedback to keep persistent”  | I want to be attracted by the proposed solution | Interview questions, Background research| Reward system |
-| Persona 1:“Needs some guidance on garbage sorting” | I want to sort easily and find more people who are also doing the sorting 
-Interview questions | Interview questions, Background research| Forum system, AI assistant system |
+| Persona 1:“Needs some guidance on garbage sorting” | I want to sort easily and find more people who are also doing the sorting  | Interview questions, Background research| Forum system, AI assistant system |
 | Interview:“Garbage sorting is troublesome and boring”| I want to feel enjoyable and meaningful in doing sorting waste | User Interviews | Behaviour analysis system |
 
 
