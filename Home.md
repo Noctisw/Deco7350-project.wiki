@@ -45,7 +45,10 @@ Second User: Environmentalists
 ![](https://user-images.githubusercontent.com/70548881/97711862-96413700-1af8-11eb-89a0-f15fb0a0e8cd.png)
 
 ## Evolution and changes
-
+### From wireframe to medium-fidelity prototype:
+We did not test the wireframe, because it is not interactive. Therefore We held a meeting and discussed how to improve the wireframe into a complete interactive prototype. From the meeting, we concluded the following points:
+* The main color should be mainly green to fit the theme. In addition, the entire color matching should be lighter to provide a clean interface.
+* The layout should be changed. Because it is a web application on mobile devices. The typesetting in the wireframe is too dense, many icons are to small to be placed on a mobile interface.
 ## Prototypes
 ### Wireframes(low fidelity prototype)
 ![](https://user-images.githubusercontent.com/70548881/97457953-34a48f80-1975-11eb-81ec-e6894aa95d12.jpg)
