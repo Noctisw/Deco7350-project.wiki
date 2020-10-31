@@ -93,6 +93,9 @@ https://xd.adobe.com/view/62b15913-f798-4b3a-82ba-f86999f067cd-37e2/
 [Testing plan](https://github.com/Noctisw/Deco7350-project/wiki/testing-plan)<br/>
 We made an evaluation of the medium-fidelity prototype. The goal is to test the usability of the application and whether the functions we designed met the requirements.
 
+### TAM
+[TAM analysis](https://github.com/Noctisw/Deco7350-project/wiki/TAM-analysis)
+
 ## User feedback
 ### In-depth interview feedback
 •	P1: <br/>
