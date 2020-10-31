@@ -1,5 +1,6 @@
-Welcome to BitterLitter
-Google drive link for the functional prototype( in case of some files missing in Github): https://drive.google.com/drive/folders/17QFkN2sXbmBhADEdJVPPS7ooyqAgfE2S?usp=sharing
+Welcome to BitterLitter<br>
+
+_Google drive link for the functional prototype( in case of some files missing in Github): https://drive.google.com/drive/folders/17QFkN2sXbmBhADEdJVPPS7ooyqAgfE2S?usp=sharing_
 ## Team Cupcakes - Members
 Junxiang Wang<br>
 Wanli Jiang<br>
